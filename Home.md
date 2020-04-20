@@ -11,8 +11,9 @@ git clone git@github.com:<your username>/STMDAQ.git
 
 ## Making changes
 
-1. In your fork, create a new branch off master.
+1. In your clone of your fork, create a new branch off master.
 ```bash
+cd STMDAQ
 git checkout -b my-feature master
 ```
 
@@ -28,4 +29,4 @@ git commit -m "<commit message>
 git push
 ```
 
-3. Open a Pull Request from your fork branch to the Mu2e/STMDAQ master branch
+3. Open a Pull Request from your fork branch to the Mu2e/STMDAQ master branch [here.](https://github.com/Mu2e/STMDAQ/compare)
