@@ -8,6 +8,7 @@ Welcome to the STMDAQ wiki!
 git clone git@github.com:<your username>/STMDAQ.git
 
 ```
+Not working? SSH authentication problems? See [here.](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
 ## Making changes
 
