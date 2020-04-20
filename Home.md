@@ -21,6 +21,9 @@ Not working? SSH authentication problems? See [here.](https://help.github.com/en
 ```bash
 cd STMDAQ
 git checkout -b my-feature master
+
+# 'publish' your branch
+git push -u origin
 ```
 
 2. Make changes, commits, etc...
