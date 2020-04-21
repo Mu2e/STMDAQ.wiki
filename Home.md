@@ -23,7 +23,7 @@ cd STMDAQ
 git checkout -b my-feature master
 
 # 'publish' your branch
-git push -u origin
+git push -u origin my-feature
 ```
 
 2. Make changes, commits, etc...
